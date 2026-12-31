@@ -166,6 +166,7 @@ body.it .cta .btn { background: #fff; color: var(--blue-deep); border-color: #ff
 .footer-grid { display: grid; gap: 32px; grid-template-columns: 2fr 1fr 1fr; }
 .site-footer h4 { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 12px; font-weight: 600; }
 .site-footer .tagline { font-family: var(--display); font-size: 28px; line-height: 34px; margin: 0 0 12px; }
+.site-footer .ownership-badge { width: 150px; height: auto; margin-top: 24px; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .site-footer .fine { border-top: 1px solid rgba(255,255,255,.25); margin-top: 32px; padding-top: 20px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; } }
